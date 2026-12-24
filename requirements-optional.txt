@@ -1,0 +1,5 @@
+# Optional heavy dependencies (gated behind ENABLE_EMBEDDINGS / ENABLE_PERPLEXITY in .env)
+# Install only on machines with sufficient RAM/CPU or GPU.
+sentence-transformers>=3.2,<5.0
+torch>=2.4,<3.0
+transformers>=4.45,<5.0
